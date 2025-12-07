@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+
+# macOS
+.DS_Store
+
+# Large Data & Weights (Ignore everywhere)
+weights/
+data/
+run/
+runs/
+visualization_output/
+
+# IDE
+.vscode/
+.idea/
+
+# Large CSVs
+submission.csv
+submission_optimized.csv

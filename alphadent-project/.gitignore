@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+
+# macOS
+.DS_Store
+
+# Dataset (Too large for GitHub)
+data/
+weights/
+
+# Outputs
+visualization_output/
+submission.csv
+submission_optimized.csv
+runs/
+*.pt
+
+# IDE
+.vscode/
+.idea/
